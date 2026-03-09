@@ -3,5 +3,6 @@ parser.tab.c
 parser.tab.h
 validator
 y.output
-y.yable.c
-y.table.h
+y.tab.c
+y.tab.h
+results.txt
